@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized Chess King piece centered in 66dp safe zone (viewbox 108x108, center 54,54) -->
+    <!-- Golden Cross on top -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M52,20h4v6h-4z" />
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M49,22h10v2h-10z" />
+    <!-- Crown crownlet -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,48l6,-12l10,6l10,-6l6,12z" />
+    <!-- King body column -->
+    <path
+        android:fillColor="#D8D8D8"
+        android:pathData="M43,48h22l-4,24h-14z" />
+    <!-- Base steps -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,72h36v4h-36z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M32,76h44v4h-44z" />
+    <!-- Blue neon orb/gem in center -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,60m-3,0a3,3 0 1,1 6,0a3,3 0 1,1 -6,0" />
+</vector>

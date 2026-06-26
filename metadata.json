@@ -1,0 +1,6 @@
+{
+  "name": "ChessMove AI Analyzer",
+  "description": "Premium AI-powered chess move analyzer. Suggests the best engine-style moves and winning advantages from photos, screenshots, or manual board setups using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
